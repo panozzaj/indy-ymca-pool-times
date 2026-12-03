@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:11:44Z",
+  "generated_at": "2026-12-03T09:11:35Z",
   "days": [
     "2026-11-29",
     "2026-11-30",
@@ -9,7 +9,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "branches": [
     {
@@ -24,7 +25,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-29": [
@@ -312,6 +314,27 @@
 
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:00 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Competition Pool",
+              "Program Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Deep Water Fitness",
+                "start_time": "10:15 AM",
+                "end_time": "11:10 AM",
+                "studio": "Program Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -329,7 +352,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-29": [
@@ -660,6 +684,52 @@
               }
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:15 AM",
+            "end_time": "9:00 AM",
+            "studios": [
+              "Indoor Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "11:00 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Indoor Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "6:00 PM",
+            "studios": [
+              "Indoor Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Instructional/Program Class Reserved",
+                "start_time": "5:00 PM",
+                "end_time": "7:00 PM",
+                "studio": "Indoor Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -675,7 +745,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -987,6 +1058,39 @@
               }
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:15 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Lap Pool",
+              "Recreational Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Deep Water Fitness",
+                "start_time": "9:00 AM",
+                "end_time": "10:00 AM",
+                "studio": "Lap Pool"
+              },
+              {
+                "title": "Shallow Water Fitness",
+                "start_time": "10:00 AM",
+                "end_time": "11:00 AM",
+                "studio": "Recreational Pool"
+              },
+              {
+                "title": "Arthritis",
+                "start_time": "10:15 AM",
+                "end_time": "11:15 AM",
+                "studio": "Recreational Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -1004,7 +1108,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-29": [
@@ -1377,6 +1482,52 @@
               }
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:00 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Fitness Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "5:00 AM",
+                "end_time": "1:00 PM",
+                "text": "3-7 lanes available Water Fit classes will take up 4 lanes Starting September 8th. (from 9:00-10:00am)"
+              }
+            ],
+            "classes": [
+              {
+                "title": "Shallow Water Fitness",
+                "start_time": "9:00 AM",
+                "end_time": "9:55 AM",
+                "studio": "Fitness Pool"
+              }
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "8:00 PM",
+            "studios": [
+              "Fitness Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "4:00 PM",
+                "end_time": "8:00 PM",
+                "text": "A minimum of 2 lanes will be available to swim laps at all times. Programs run Mondays - Thursdays 4:30 - 7:45pm. Please note that no open swimming is available due to programs during this time in swimming lanes."
+              }
+            ],
+            "classes": [
+              {
+                "title": "Instructional/Program Class Reserved",
+                "start_time": "4:30 PM",
+                "end_time": "7:15 PM",
+                "studio": "Fitness Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -1392,7 +1543,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -1537,35 +1689,13 @@
         ],
         "2026-12-02": [
           {
-            "start_time": "5:00 AM",
+            "start_time": "6:00 AM",
             "end_time": "9:00 AM",
             "studios": [
-              "Lap Pool",
               "Program Pool"
             ],
             "notes": [
-              {
-                "start_time": "5:00 AM",
-                "end_time": "7:55 AM",
-                "text": "4 lanes available"
-              }
-            ],
-            "classes": [
 
-            ]
-          },
-          {
-            "start_time": "10:00 AM",
-            "end_time": "10:55 AM",
-            "studios": [
-              "Lap Pool"
-            ],
-            "notes": [
-              {
-                "start_time": "10:00 AM",
-                "end_time": "10:55 AM",
-                "text": "4 lap lanes available"
-              }
             ],
             "classes": [
 
@@ -1575,28 +1705,10 @@
             "start_time": "12:00 PM",
             "end_time": "1:00 PM",
             "studios": [
-              "Program Pool",
-              "Lap Pool"
+              "Program Pool"
             ],
             "notes": [
 
-            ],
-            "classes": [
-
-            ]
-          },
-          {
-            "start_time": "4:00 PM",
-            "end_time": "4:45 PM",
-            "studios": [
-              "Lap Pool"
-            ],
-            "notes": [
-              {
-                "start_time": "4:00 PM",
-                "end_time": "4:45 PM",
-                "text": "3 Lanes Available"
-              }
             ],
             "classes": [
 
@@ -1606,8 +1718,7 @@
             "start_time": "7:00 PM",
             "end_time": "8:00 PM",
             "studios": [
-              "Program Pool",
-              "Lap Pool"
+              "Program Pool"
             ],
             "notes": [
 
@@ -1620,17 +1731,12 @@
         "2026-12-03": [
           {
             "start_time": "5:00 AM",
-            "end_time": "10:30 AM",
+            "end_time": "10:00 AM",
             "studios": [
-              "Lap Pool",
               "Program Pool"
             ],
             "notes": [
-              {
-                "start_time": "5:00 AM",
-                "end_time": "10:30 AM",
-                "text": "4 lanes available"
-              }
+
             ],
             "classes": [
 
@@ -1911,6 +2017,62 @@
 
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:00 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Lap Pool",
+              "Program Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "4:05 PM",
+            "end_time": "4:55 PM",
+            "studios": [
+              "Lap Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "4:05 PM",
+                "end_time": "4:55 PM",
+                "text": "3 lanes available"
+              }
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "5:00 PM",
+            "end_time": "8:00 PM",
+            "studios": [
+              "Lap Pool",
+              "Program Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "5:00 PM",
+                "end_time": "7:00 PM",
+                "text": "1 lane available"
+              },
+              {
+                "start_time": "7:00 PM",
+                "end_time": "8:00 PM",
+                "text": "4 lap lanes available"
+              }
+            ],
+            "classes": [
+
+            ]
+          }
         ]
       },
       "alerts": {
@@ -1926,7 +2088,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -1953,8 +2116,8 @@
             "start_time": "4:00 PM",
             "end_time": "8:00 PM",
             "studios": [
-              "Therapy Pool",
-              "Lap Pool"
+              "Lap Pool",
+              "Therapy Pool"
             ],
             "notes": [
 
@@ -2151,6 +2314,41 @@
 
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:15 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Lap Pool",
+              "Therapy Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "8:00 PM",
+            "studios": [
+              "Lap Pool",
+              "Therapy Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Shallow Water Fitness",
+                "start_time": "6:15 PM",
+                "end_time": "7:00 PM",
+                "studio": "Therapy Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -2166,7 +2364,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -2549,6 +2748,50 @@
               }
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:15 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Indoor Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Aqua Zumba",
+                "start_time": "8:30 AM",
+                "end_time": "9:30 AM",
+                "studio": "Indoor Pool"
+              },
+              {
+                "title": "Arthritis",
+                "start_time": "12:00 PM",
+                "end_time": "1:00 PM",
+                "studio": "Indoor Pool"
+              }
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "6:00 PM",
+            "studios": [
+              "Indoor Pool"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Instructional/Program Class Reserved",
+                "start_time": "5:00 PM",
+                "end_time": "6:00 PM",
+                "studio": "Indoor Pool"
+              }
+            ]
+          }
         ]
       },
       "alerts": {
@@ -2564,7 +2807,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -2969,6 +3213,80 @@
 
             ]
           }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "5:15 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Lap Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "5:15 AM",
+                "end_time": "9:00 AM",
+                "text": "4 Lanes Safety Break from 6:30am to 7:00"
+              },
+              {
+                "start_time": "9:00 AM",
+                "end_time": "11:00 AM",
+                "text": "3 Lanes"
+              },
+              {
+                "start_time": "11:00 AM",
+                "end_time": "1:00 PM",
+                "text": "4 Lanes"
+              }
+            ],
+            "classes": [
+              {
+                "title": "Closed Pool",
+                "start_time": "6:30 AM",
+                "end_time": "7:00 AM",
+                "studio": "Lap Pool"
+              },
+              {
+                "title": "Aqua Challenge",
+                "start_time": "8:00 AM",
+                "end_time": "9:00 AM",
+                "studio": "Lap Pool"
+              }
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "6:30 PM",
+            "studios": [
+              "Lap Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "4:00 PM",
+                "end_time": "5:30 PM",
+                "text": "3 Lanes"
+              }
+            ],
+            "classes": [
+
+            ]
+          },
+          {
+            "start_time": "7:30 PM",
+            "end_time": "8:30 PM",
+            "studios": [
+              "Lap Pool"
+            ],
+            "notes": [
+              {
+                "start_time": "7:30 PM",
+                "end_time": "8:30 PM",
+                "text": "3 Lanes"
+              }
+            ],
+            "classes": [
+
+            ]
+          }
         ]
       },
       "alerts": {
@@ -2984,7 +3302,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "schedule": {
         "2026-11-30": [
@@ -2992,8 +3311,8 @@
             "start_time": "5:15 AM",
             "end_time": "1:00 PM",
             "studios": [
-              "Lap Pool-Program Space",
-              "Lap Lanes 1 & 2"
+              "Lap Lanes 1 & 2",
+              "Lap Pool-Program Space"
             ],
             "notes": [
 
@@ -3006,8 +3325,8 @@
             "start_time": "4:00 PM",
             "end_time": "6:00 PM",
             "studios": [
-              "Lap Pool-Program Space",
-              "Lap Lanes 1 & 2"
+              "Lap Lanes 1 & 2",
+              "Lap Pool-Program Space"
             ],
             "notes": [
 
@@ -3213,6 +3532,47 @@
             ],
             "classes": [
 
+            ]
+          }
+        ],
+        "2026-12-08": [
+          {
+            "start_time": "8:00 AM",
+            "end_time": "1:00 PM",
+            "studios": [
+              "Lap Lanes 1 & 2",
+              "Lap Pool-Program Space"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Aqua Tabata",
+                "start_time": "10:00 AM",
+                "end_time": "11:00 AM",
+                "studio": "Lap Lanes 1 & 2"
+              }
+            ]
+          },
+          {
+            "start_time": "4:00 PM",
+            "end_time": "8:00 PM",
+            "studios": [
+              "Lap Lanes 1 & 2",
+              "Therapy Pool",
+              "Lap Pool-Program Space"
+            ],
+            "notes": [
+
+            ],
+            "classes": [
+              {
+                "title": "Instructional/Program Class Reserved",
+                "start_time": "4:30 PM",
+                "end_time": "6:00 PM",
+                "studio": "Lap Lanes 1 & 2"
+              }
             ]
           }
         ]
