@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:10:44Z",
+  "generated_at": "2026-12-10T09:10:22Z",
   "days": [
     "2026-12-06",
     "2026-12-07",
@@ -945,7 +945,8 @@
             "start_time": "4:00 PM",
             "end_time": "7:45 PM",
             "studios": [
-              "Lap Pool"
+              "Lap Pool",
+              "Recreational Pool"
             ],
             "notes": [
               {
@@ -956,10 +957,22 @@
             ],
             "classes": [
               {
+                "title": "Aqua Zumba",
+                "start_time": "5:30 PM",
+                "end_time": "6:30 PM",
+                "studio": "Recreational Pool"
+              },
+              {
                 "title": "Deep Water Fitness",
                 "start_time": "6:00 PM",
                 "end_time": "7:00 PM",
                 "studio": "Lap Pool"
+              },
+              {
+                "title": "Shallow Water Fitness",
+                "start_time": "6:30 PM",
+                "end_time": "7:30 PM",
+                "studio": "Recreational Pool"
               }
             ]
           }
@@ -1004,13 +1017,19 @@
             "start_time": "4:00 PM",
             "end_time": "7:45 PM",
             "studios": [
-              "Lap Pool"
+              "Lap Pool",
+              "Recreational Pool"
             ],
             "notes": [
 
             ],
             "classes": [
-
+              {
+                "title": "Aqua Challenge",
+                "start_time": "5:00 PM",
+                "end_time": "6:00 PM",
+                "studio": "Recreational Pool"
+              }
             ]
           }
         ],
@@ -2435,8 +2454,8 @@
             "start_time": "4:00 PM",
             "end_time": "8:00 PM",
             "studios": [
-              "Lap Pool",
-              "Therapy Pool"
+              "Therapy Pool",
+              "Lap Pool"
             ],
             "notes": [
 
@@ -3636,8 +3655,8 @@
             "start_time": "8:00 AM",
             "end_time": "1:00 PM",
             "studios": [
-              "Lap Pool-Program Space",
-              "Lap Lanes 1 & 2"
+              "Lap Lanes 1 & 2",
+              "Lap Pool-Program Space"
             ],
             "notes": [
 
